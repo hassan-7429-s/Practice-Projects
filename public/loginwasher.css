@@ -1,0 +1,63 @@
+/* Body & general font */
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:#f4f6fb;
+    font-family:Segoe UI;
+    margin:0;
+}
+
+/* Login box container */
+.login-box{
+    position: relative;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.1);
+    width:300px;
+    box-sizing:border-box;
+}
+
+/* Inputs and buttons */
+input, button{
+    width:100%;
+    padding:12px;
+    margin-top:10px;
+    border-radius:6px;
+    border:1px solid #ccc;
+    box-sizing:border-box;
+    font-size:1rem;
+}
+
+/* Button specific styling */
+button{
+    background:#2563eb;
+    color:white;
+    border:none;
+    cursor:pointer;
+    font-weight:600;
+}
+
+button:hover{
+    background:#1d4ed8;
+}
+
+/* Links styling */
+a{
+    color:#2563eb;
+    text-decoration:underline;
+    cursor:pointer;
+}
+
+a:hover{
+    color:#1d4ed8;
+}
+
+/* Link container below login box */
+.link-container{
+    text-align:center;
+    margin-top:10px;
+    font-size:0.85rem;
+}

@@ -1,0 +1,272 @@
+/* ===================
+   GLOBAL RESET & BASE
+=================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background: #eef2f7;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+*, button, input {
+    transition: all 0.25s ease-in-out;
+}
+
+/* ===================
+   LOGIN & SIGNUP PAGE
+=================== */
+body.login-signup {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
+}
+
+@keyframes gradientBG {
+    0% {background-position:0% 50%;}
+    50% {background-position:100% 50%;}
+    100% {background-position:0% 50%;}
+}
+
+.login-box,
+.signup-box {
+    width: 360px;
+    background: rgba(255,255,255,0.95);
+    padding: 32px;
+    border-radius: 16px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+    backdrop-filter: blur(10px);
+}
+
+.login-box h2,
+.signup-box h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 24px;
+    color: #2563eb;
+}
+
+/* ===================
+   INPUT FIELDS
+=================== */
+input {
+    width: 100%;
+    padding: 14px;
+    margin-top: 12px;
+    border-radius: 10px;
+    border: 1px solid #d1d5db;
+    font-size: 1rem;
+    outline: none;
+}
+
+input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37,99,235,0.2);
+}
+
+/* ===================
+   BUTTONS (MODERN)
+=================== */
+button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+
+    width: 100%;
+    padding: 14px;
+    border-radius: 10px;
+    font-size: 1.05rem;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    color: white;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(37,99,235,0.4);
+}
+
+/* ===================
+   LINK CONTAINER
+=================== */
+.link-container {
+    text-align: center;
+    margin-top: 16px;
+    font-size: 0.95rem;
+}
+
+.link-container a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.link-container a:hover {
+    text-decoration: underline;
+}
+
+/* ===================
+   DASHBOARD LAYOUT
+=================== */
+body.dashboard {
+    display: flex;
+    min-height: 100vh;
+    background: #f1f5f9;
+}
+
+/* subtle background overlay */
+body.dashboard::before {
+    content:"";
+    position:fixed;
+    width:100%;
+    height:100%;
+    background: url('https://images.unsplash.com/photo-1581090700227-6b41dfbd86a6?auto=format&fit=crop&w=1920&q=80') no-repeat center/cover;
+    opacity: 0.12;
+    z-index: -1;
+}
+
+/* ===================
+   SIDEBAR
+=================== */
+.sidebar {
+    min-width: 260px;
+    background: rgba(30,41,59,0.95);
+    color: #fff;
+    padding: 32px 24px;
+    box-shadow: 5px 0 15px rgba(0,0,0,0.3);
+}
+
+.sidebar h2 {
+    margin-bottom: 30px;
+}
+
+.sidebar a {
+    display: block;
+    color: #cbd5f5;
+    padding: 12px 0;
+    text-decoration: none;
+}
+
+.sidebar a:hover {
+    color: white;
+}
+
+/* ===================
+   MAIN CONTENT
+=================== */
+.main {
+    flex: 1;
+    padding: 32px;
+}
+
+header h1 {
+    margin-bottom: 20px;
+}
+
+/* ===================
+   STATS CARDS
+=================== */
+.stats {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.stat {
+    flex: 1;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+/* ===================
+   DASHBOARD CONTENT
+=================== */
+.dashboard {
+    display: flex;
+    gap: 20px;
+}
+
+.form, .list {
+    flex: 1;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+/* ===================
+   CUSTOMER CARD
+=================== */
+.customer {
+    background: #fff;
+    padding: 16px 18px;
+    border-radius: 12px;
+
+.customer:hover {
+    transform: scale(1.02);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+/* ===================
+   PAYMENT STATUS
+=================== */
+.paid, .unpaid {
+    font-weight: 700;
+    padding: 3px 8px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+}
+
+.paid {
+    background: #d1fae5;
+    color: #16a34a;
+}
+
+.unpaid {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+/* ===================
+   TOAST NOTIFICATION
+=================== */
+.toast {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    color: white;
+    padding: 14px 22px;
+    font-weight: 600;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+
+    display: none;
+    z-index: 9999;
+}
+
+.delete-section {
+    background: white;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
